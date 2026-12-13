@@ -1,0 +1,26 @@
+# Supports RGB Birdflop / Minecraft RGB Gradient Creator formats:
+# - <gradient:#FFD700:#FF8C00>Lemon Casino</gradient>
+# - &#FFD700, #FFD700, <#FFD700>, &x&F&F&D&7&0&0
+# All ASCII text is automatically rendered in Small Caps!
+
+prefix: "<gradient:#FFF200:#FF9900>ʟᴇᴍᴏɴ ᴄᴀꜱɪɴᴏ</gradient> &8» "
+
+general:
+  no-permission: "%prefix%&#FF5555ʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ."
+  player-only: "%prefix%&#FF5555ᴏɴʟʏ ᴘʟᴀʏᴇʀꜱ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ."
+  reloaded: "%prefix%<gradient:#55FF55:#00CC66>ʟᴇᴍᴏɴ ᴄᴀꜱɪɴᴏ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ʀᴇʟᴏᴀᴅᴇᴅ!</gradient>"
+  economy-missing: "%prefix%&#FF5555ᴠᴀᴜʟᴛ ᴇᴄᴏɴᴏᴍʏ ᴡᴀꜱ ɴᴏᴛ ꜰᴏᴜɴᴅ ᴏɴ ᴛʜɪꜱ ꜱᴇʀᴠᴇʀ."
+
+casino:
+  age-confirmed: "%prefix%&#55FF55ᴀɢᴇ ᴠᴇʀɪꜰɪᴇᴅ! ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ʟᴇᴍᴏɴ ᴄᴀꜱɪɴᴏ."
+  age-denied: "%prefix%&#FF5555ʏᴏᴜ ᴍᴜꜱᴛ ᴄᴏɴꜰɪʀᴍ ʏᴏᴜʀ ᴀɢᴇ ᴛᴏ ᴘʟᴀʏ."
+  insufficient-funds: "%prefix%&#FF5555ʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴇɴᴏᴜɢʜ ᴍᴏɴᴇʏ (ɴᴇᴇᴅ %currency%%amount%)."
+  invalid-bet: "%prefix%&#FF5555ʙᴇᴛ ᴍᴜꜱᴛ ʙᴇ ʙᴇᴛᴡᴇᴇɴ %currency%%min% ᴀɴᴅ %currency%%max%."
+  already-spinning: "%prefix%&#FFAA00ᴘʟᴇᴀꜱᴇ ᴡᴀɪᴛ ꜰᴏʀ ᴛʜᴇ ᴄᴜʀʀᴇɴᴛ ʀᴏᴜʟᴇᴛᴛᴇ ꜱᴘɪɴ ᴛᴏ ꜰɪɴɪꜱʜ."
+  spin-started: "%prefix%&#FFF066ʙᴇᴛ ᴏꜰ &#FFD700%currency%%amount% &#FFF066ᴘʟᴀᴄᴇᴅ ᴏɴ %choice%&#FFF066! ꜱᴘɪɴɴɪɴɢ..."
+  win: "%prefix%<gradient:#55FF55:#AAFF00>ʏᴏᴜ ᴡᴏɴ!</gradient> &#FFF066ʀᴇꜱᴜʟᴛ: %result% &#888888| &#55FF55+%currency%%payout%"
+  lose: "%prefix%&#FF6B6Bʏᴏᴜ ʟᴏꜱᴛ! &#FFF066ʀᴇꜱᴜʟᴛ: %result% &#888888| &#FF5555-%currency%%amount%"
+
+menus:
+  age-title: "<gradient:#FFD700:#FF8C00>ʟᴇᴍᴏɴ ᴄᴀꜱɪɴᴏ - ᴀɢᴇ ᴄʜᴇᴄᴋ</gradient>"
+  roulette-title: "<gradient:#FFF200:#FF9900>ʟᴇᴍᴏɴ ᴄᴀꜱɪɴᴏ - ʀᴏᴜʟᴇᴛᴛᴇ</gradient>"

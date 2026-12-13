@@ -1,0 +1,22 @@
+name: LemonCasino
+version: '${project.version}'
+main: ink.lemonmc.lemoncasino.LemonCasino
+api-version: '1.21'
+author: QeiwtDev99
+description: Lemon Casino plugin with Roulette, Age Verification, Small Caps, and RGB Gradient support.
+softdepend:
+  - Vault
+commands:
+  casino:
+    description: Main command for Lemon Casino
+    aliases:
+      - lemoncasino
+      - lc
+    usage: /casino [play|reload|setnpc|balance]
+permissions:
+  lemoncasino.use:
+    description: Allows playing Lemon Casino games
+    default: true
+  lemoncasino.admin:
+    description: Allows reloading config and managing Lemon Casino
+    default: op

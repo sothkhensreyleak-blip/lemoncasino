@@ -1,0 +1,21 @@
+# Lemon Casino Configuration (Paper/Leaf 1.21.11+)
+settings:
+  require-age-confirmation: true
+  min-bet: 100.0
+  max-bet: 100000.0
+  default-bet: 500.0
+  bet-step: 100.0
+  currency-symbol: "$"
+  auto-small-caps: true
+
+multipliers:
+  red: 2.0
+  black: 2.0
+  green: 14.0
+
+sounds:
+  open-menu: "BLOCK_NOTE_BLOCK_PLING"
+  click: "UI_BUTTON_CLICK"
+  spin-tick: "BLOCK_NOTE_BLOCK_HAT"
+  win: "ENTITY_PLAYER_LEVELUP"
+  lose: "ENTITY_VILLAGER_NO"
