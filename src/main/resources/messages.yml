@@ -1,0 +1,8 @@
+prefix: "&#FFB703&l[ʟᴇᴍᴏɴ ᴄᴀꜱɪɴᴏ] &r"
+wheel-created: "{prefix}&#7CFF7Cបានបង្កើតរង្វង់ Roulette (0-36) នៅទីតាំងបច្ចុប្បន្ន!"
+wheel-removed: "{prefix}&#FF758Fបានលុបរង្វង់ Roulette និង Hologram រួចរាល់!"
+bet-placed: "{prefix}&#7CFF7Cអ្នកបានចាក់ &#FFFFFF{amount} &#7CFF7Cលើ &#FFD700{choice}&#7CFF7C!"
+wheel-result: "{prefix}&#00E5FFលទ្ធផលធ្លាក់លើលេខ &#FFFFFF{number} &#7CFF7C({color})!"
+wheel-win: "{prefix}&#55FF55អបអរសាទរ! អ្នកឈ្នះ &#FFFFFF{payout} &#7CFF7C(x{mult})!"
+reloaded: "{prefix}&#7CFF7Cបានផ្ទុក config និង messages ឡើងវិញ!"
+no-permission: "{prefix}&#FF5555អ្នកមិនមានសិទ្ធិប្រើ command នេះទេ។"

@@ -1,0 +1,13 @@
+name: LemonCasino
+version: 1.0.0
+main: com.lemon.casino.LemonCasinoPlugin
+api-version: "1.21"
+commands:
+  lemoncasino:
+    description: Manage Lemon Casino wheel
+    aliases: [lc, casino]
+    usage: /lemoncasino <create|remove|bet|reload>
+permissions:
+  lemoncasino.admin:
+    description: Admin permission for Lemon Casino
+    default: op

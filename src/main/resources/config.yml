@@ -1,0 +1,20 @@
+settings:
+  cooldown-seconds: 50
+  spin-duration-ticks: 100
+
+wheel:
+  radius: 5.5
+  blocks:
+    zero: "LIME_WOOL"
+    black: "BLACK_WOOL"
+    red: "RED_WOOL"
+  multipliers:
+    zero: 5.5
+    black: 1.7
+    red: 1.7
+  hologram:
+    offset-y: 3.5
+    lines:
+      - "&#FFB703&lʟᴇᴍᴏɴ ᴄᴀꜱɪɴᴏ"
+      - "&#FFFFFFʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴏɴ ᴛʜᴇ ᴡʜᴇᴇʟ ᴛᴏ ᴘʟᴀᴄᴇ ᴀ ʙᴇᴛ!"
+      - "&#FFD700ʀᴏʟʟɪɴɢ ɪɴ &#FF5555{cooldown}s&#FFD700!"
